@@ -36,7 +36,8 @@ This project uses **n8n** to automate sending requests and follow-ups to HR, rec
 ---
 
 ## 🧩 Workflow Preview  
-*(Add screenshot here)*  
+<img width="1661" height="714" alt="image" src="https://github.com/user-attachments/assets/df60c848-e98b-4b55-a405-1a86995e32fe" />
+
 
 ---
 
@@ -49,7 +50,7 @@ Want to improve this project?
 ---
 
 ## 📬 Connect With Me  
-- 💼 [LinkedIn](https://www.linkedin.com/in/yourprofile)  
+
 - 📧 your.email@example.com  
 
 ⭐ Don’t forget to star this repo if you find it useful! 🌟  
